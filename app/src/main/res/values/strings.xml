@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">Converse.ai</string>
+    <string name="app_name_title">Converse</string>
+    <string name="main_text">Say <font color="#00FFFF">\"Hey Converse\"</font> to dictate task or capture immediate idea</string>
+    <string name="sub_text"><font color="#00FFFF">Voice to input active for prompt action</font></string>
+    <string name="desc_home_button">Navigate to home</string>
+    <string name="desc_schedules_button">Tasks and schedules</string>
+    <string name="desc_principles_button">Principles</string>
+    <string name="desc_resolutions_button">Resolutions</string>
+    <string name="desc_achievements_button">Achievements</string>
+    <string name="sound_waves">Audio waveform indicator</string>
+    <string name="text_voice_tasks"><font color="#0000FF">VOICE</font> TASKS</string>
+    <string name="schedules_layout">SCHEDULES</string>
+    <string name="principles_layout">PRINCIPLES</string>
+    <string name="resolutions_layout">RESOLUTIONS</string>
+    <string name="achievements_layout">ACHIEVEMENTS</string>
+    <string name="chevron">Go back</string>
+    <string name="hint_text">Set task or reminder</string>
+    <string name="speak_hint">Start Speaking</string>
+    <string name="listening_hint">Listening&#8230;</string>
+    <string name="timer_out">Back to recording layout</string>
+    <string name="recordingStopped_hint">Voice tasks stopped</string>
+    <string name="toRecordingLayout_hint">To resume, tap anywhere</string>
+    <string name="task_description">I heard&#8230;</string>
+    <string name="task_title">TASK</string>
+    <string name="task_date">DATE</string>
+    <string name="task_time">TIME</string>
+    <string name="add_task_description">Add Task</string>
+    <string name="layout_header">Create Task</string>
+    <string name="task_title_hint">e.g. , Final Design QA</string>
+    <string name="task_title_bar">Task Title</string>
+    <string name="date_setter_bar">Date</string>
+    <string name="time_bar">Time</string>
+    <string name="description_bar">Description</string>
+    <string name="description_hint">Add Task details&#8230;(Optional)</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="save_task_button">Save Task</string>
+    <string name="time_colon">:</string>
+    <string name="sign_in_button">Sign Up</string>
+    <string name="sign_in_header">Create Your Account</string>
+    <string name="hint_first_name">Enter your first name</string>
+    <string name="hint_last_name">Enter your last name</string>
+    <string name="hint_email">your@gmail.com</string>
+    <string name="hint_password_hash">Enter your password</string>
+    <string name="label_first_name">First Name</string>
+    <string name="label_last_name">Last Name</string>
+    <string name="label_email">Email Address</string>
+    <string name="label_password_hash">Password</string>
+    <string name="to_login_layout"><font color="#FDFDFD">Already have an account?</font> <font color="#2575D0">Log In</font></string>
+    <string name="login_header">Log In To Your Account </string>
+    <string name="login_button">Log In</string>
+    <string name="to_sign_in_layout"><font color="#FDFDFD">Don`t have an account?</font> <font color="#2575D0">Sign Up</font></string>
+    <string name="event_color_title">EVENT COLOR</string>
+    <string name="cd_previous_tasks">To previous task</string>
+    <string name="cd_next_task">To next tasks</string>
+    <string name="editing_layout">Edit Task</string>
+    <string name="tv_save_button">Save</string>
+    <string name="editing_task">Edit your task</string>
+    <string name="editing_time">Reminder</string>
+    <string name="time_value">Edit time</string>
+</resources>

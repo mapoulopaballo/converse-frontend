@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <TextView
+        android:id="@+id/tv_app_title"
+        android:text="@string/app_name_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:scaleType="fitCenter"
+        android:fontFamily="serif"
+        android:textSize="33sp"
+        android:textColor="#FDFDFD"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <TextView
+        android:id="@+id/SignInHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100dp"
+        android:layout_marginStart="80dp"
+        android:text="@string/sign_in_header"
+        android:textSize="25sp"
+        android:textColor="#FDFDFD"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <LinearLayout
+        android:layout_width="375dp"
+        android:layout_height="585dp"
+        android:layout_marginTop="15dp"
+        android:orientation="vertical"
+        android:background="@drawable/sign_in_blue_outline"
+        app:layout_constraintTop_toBottomOf="@id/SignInHeader"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="50dp"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="5dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="4dp"
+                    android:text="@string/label_first_name"
+                    android:textColor="#FDFDFD"
+                    android:textSize="15sp"/>
+
+                <EditText
+                    android:id="@+id/etFirstName"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:background="@drawable/sign_in_blue_outline"
+                    android:drawableStart="@drawable/baseline_person_24"
+                    android:drawableTint="#CCCCCC"
+                    android:hint="@string/hint_first_name"
+                    android:inputType="textPersonName"
+                    android:importantForAutofill="no"
+                    android:textSize="15sp"
+                    android:textColor="#FDFDFD"
+                    android:textColorHint="#666666"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="4dp"
+                    android:text="@string/label_last_name"
+                    android:textColor="#FDFDFD"/>
+
+                <EditText
+                    android:id="@+id/etLastName"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:background="@drawable/sign_in_blue_outline"
+                    android:drawableStart="@drawable/baseline_person_24"
+                    android:drawableTint="#CCCCCC"
+                    android:hint="@string/hint_last_name"
+                    android:inputType="textPersonName"
+                    android:importantForAutofill="no"
+                    android:textSize="15sp"
+                    android:textColor="#FDFDFD"
+                    android:textColorHint="#666666"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="47dp"
+            android:layout_marginBottom="4dp"
+            android:layout_marginStart="9dp"
+            android:text="@string/label_email"
+            android:textColor="#FDFDFD"/>
+
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/sign_in_blue_outline"
+            android:drawableStart="@drawable/baseline_email_24"
+            android:drawableTint="#CCCCCC"
+            android:hint="@string/hint_email"
+            android:inputType="textEmailAddress"
+            android:importantForAutofill="no"
+            android:textSize="14sp"
+            android:textColor="#FDFDFD"
+            android:textColorHint="#666666"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="47dp"
+            android:layout_marginBottom="4dp"
+            android:layout_marginStart="9dp"
+            android:text="@string/label_password_hash"
+            android:textColor="#FDFDFD"
+            android:textSize="15sp"/>
+
+        <EditText
+            android:id="@+id/etPasswordHash"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/sign_in_blue_outline"
+            android:drawableStart="@drawable/baseline_lock_24"
+            android:drawableTint="#CCCCCC"
+            android:hint="@string/hint_password_hash"
+            android:inputType="textPassword"
+            android:importantForAutofill="no"
+            android:textSize="15sp"
+            android:textColor="#FDFDFD"
+            android:textColorHint="#666666"/>
+
+        <Button
+            android:id="@+id/btnSignUp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="47dp"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/bg_rounded_corner"
+            android:text="@string/sign_in_button"
+            android:textSize="15sp"
+            android:gravity="center"
+            android:textColor="#FDFDFD"
+            app:backgroundTint="@null"
+            tools:ignore="VisualLintButtonSize"/>
+
+        <TextView
+            android:id="@+id/tvLoginPrompt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:minWidth="48dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="47dp"
+            android:text="@string/to_login_layout"
+            android:textSize="17sp" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
