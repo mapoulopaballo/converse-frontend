@@ -484,7 +484,8 @@ public class ScheduleAdapter extends RecyclerView.Adapter<ScheduleAdapter.ViewHo
         int [] colors = {
                 Color.parseColor("#FF2722") , Color.parseColor("#FF9800") , Color.parseColor("#FFEB3B") ,
                 Color.parseColor("#4CAF50") , Color.parseColor("#2196F3") , Color.parseColor("#9C27B0") ,
-                Color.parseColor("#009688") , Color.parseColor("#00BCD4") , Color.parseColor("#E91E63")
+                Color.parseColor("#009688") , Color.parseColor("#00BCD4") , Color.parseColor("#E91E63") ,
+                Color.parseColor("#FFFFFF") , Color.parseColor("#8B5A2B") , Color.parseColor("#6E161E")
         };
 
         GridLayout colorGrid = new GridLayout(context);
